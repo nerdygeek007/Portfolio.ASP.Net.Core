@@ -1,0 +1,99 @@
+﻿@model Portfolio.Models.Profile
+
+@{
+    ViewData["Title"] = "Portfolio";
+}
+
+<div class="text-center">
+
+    <h1 class="display-4">
+
+        @Model.Name
+
+    </h1>
+
+    <h3 class="text-primary">
+
+        @Model.Role
+
+    </h3>
+
+</div>
+
+<hr>
+
+<section id="about">
+
+    <h2>
+        About Me
+    </h2>
+
+    <p>
+
+        @Model.About
+
+    </p>
+
+</section>
+
+<hr>
+
+<section>
+
+    <h2>
+
+        Skills
+
+    </h2>
+
+    <div class="alert alert-success">
+
+        @Model.Skills
+
+    </div>
+
+</section>
+
+<hr>
+
+<section id="contact">
+
+    <h2>
+
+        Contact
+
+    </h2>
+
+    <p>
+
+        Email:
+        <strong>
+
+            @Model.Email
+
+        </strong>
+
+    </p>
+
+    <p>
+
+        Phone:
+        <strong>
+
+            @Model.Phone
+
+        </strong>
+
+
+    </p>
+
+
+        
+        <a href="@Model.GitHub" border-width = "3px">
+
+            <img src="~/images/github-logo.webp" asp-append-version="true" alt="GitHub logo" class="icon" width="20px" height="20px"/> GitHub
+        
+        </a>
+    
+
+</section>
